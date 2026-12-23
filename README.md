@@ -1,59 +1,44 @@
-# Dabubble
+# DABubble
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.2.6.
+DABubble is a chat app in the style of Slack with channels, direct messages and threads. It is a project from the frontend course at Developer Akademie, built after the Figma template of the course.
 
-## Development server
+## Built with
 
-To start a local development server, run:
+- Angular 22 with standalone components
+- TypeScript
+- SCSS
+- Firebase Authentication and Cloud Firestore
 
-```bash
-ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Getting started
 
 ```bash
-ng generate component component-name
+git clone https://github.com/SelOz34/DaBubble.git
+cd DaBubble
+npm install
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Create the local Firebase config before the first start:
+
+1. Copy `src/environments/environment.example.ts` and name the copy `environment.ts`.
+2. Open the project settings in the Firebase console and copy the web config.
+3. Paste the values into `environment.ts`. Git ignores this file.
 
 ```bash
-ng generate --help
+npm start
 ```
 
-## Building
+Then open `http://localhost:4200/`.
 
-To build the project run:
+## Project structure
 
-```bash
-ng build
 ```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
+src/
+  styles.scss            only loads app/dabubble_style
+  environments/          Firebase config: the template and your local copy
+  app/
+    app.routes.ts        one route per page
+    pages/               one component per route
+    shared/services/     services used by the whole app
+    dabubble_style/      variables, reset and global classes
+firestore.rules          access rules of the database
 ```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
