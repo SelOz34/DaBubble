@@ -1,0 +1,31 @@
+@use 'variables' as v;
+
+/* ---------- Reset ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------- Grundelemente ---------- */
+
+body {
+    background-color: v.$color-white;
+    font-family: sans-serif;
+    font-size: v.$font-size-body;
+    color: v.$color-black;
+}
+
+// Buttons und Eingabefelder: kein Standard-Rahmen, Schrift der Seite
+button,
+input,
+textarea {
+    border: unset;
+    font-family: inherit;
+    font-size: inherit;
+}
+
+button {
+    cursor: pointer;
+}
